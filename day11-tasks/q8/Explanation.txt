@@ -1,0 +1,11 @@
+EXTRA: explain in 5 lines why const objects can still change and show Object.freeze with a nested object example.
+
+1.const prevents reassigning the variable but it does not make an object's contents unchangeable.
+
+2.you can still change a property or add a new one
+
+3.Object.freeze() prevents changes to an object own properties.
+
+4.But Object.freeze() is shallow , so a nested object can still change.
+
+5.To freeze nested objects too, you must freeze each level.
